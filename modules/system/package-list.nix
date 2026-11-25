@@ -65,6 +65,7 @@
       btop
       duf
       dust
+      fetch
       fastfetch
 
       # --- Interactive File & Navigation Managers ---
