@@ -51,7 +51,6 @@
       # --- Version Control Systems ---
       git
       github-cli
-      lazygit
       tea
       delta
     ];
