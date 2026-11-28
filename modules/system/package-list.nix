@@ -171,8 +171,10 @@
       nix-search-tv
       nixd
 
-      # Markdown Linter
+      # Markdown Linter & Spell Checking
       rumdl
+      (aspellWithDicts (dicts: with dicts; [en]))
+      typos
 
       # --- AI Assistance & Diagramming ---
       github-copilot-cli
