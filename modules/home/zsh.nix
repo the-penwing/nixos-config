@@ -1,7 +1,6 @@
 {
   config,
   pkgs,
-  lib,
   ...
 }: {
   programs.zsh = {
@@ -28,10 +27,6 @@
       python3 = "python3.14";
       python = "python3.14";
       pip = "uv pip";
-      evil-winrm = "evil-winrm-py";
-      tree-no-docs = "tree --gitignore -I '*.md' --prune";
-      czb = "cargo zigbuild";
-      czbr = "cargo zigbuild --release";
       rust-docs = "xdg-open \"$(rustc --print sysroot)/share/doc/rust/html/index.html\"";
       ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history";
       nso = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --bind 'enter:execute(nix-search-tv preview {})+accept'";
@@ -135,6 +130,9 @@
       # PgUp/PgDn: line start/end
       bindkey '^[[5~' beginning-of-line
       bindkey '^[[6~' end-of-line
+
+      # Remove BSD fetch completions
+      compdef -d fetch
     '';
   };
   home.sessionPath = [
