@@ -116,6 +116,7 @@
       cargo-expand
       cargo-release
       cargo-all-features
+      cargo-watch
       slint-lsp
       (rust-bin.stable.latest.default.override {
         extensions = ["rust-src" "rust-analyzer"];
