@@ -41,7 +41,7 @@
       wallpaper = [
         {
           monitor = "";
-          path = "${../../dotfiles/desktop/wallpaper/dracula-nixos.png}";
+          path = "${../../dotfiles/desktop/wallpaper/eclipse.jpg}";
           fit_mode = "cover";
         }
       ];
@@ -57,7 +57,7 @@
       background = [
         {
           monitor = "";
-          path = "${../../dotfiles/desktop/wallpaper/dracula-nixos.png}";
+          path = "${../../dotfiles/desktop/wallpaper/eclipse.jpg}";
           blur_passes = 2;
         }
       ];
