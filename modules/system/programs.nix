@@ -1,8 +1,4 @@
-{
-  pkgs,
-  lib,
-  ...
-}: {
+{pkgs, ...}: {
   programs.fuse = {
     enable = true;
     userAllowOther = true;
@@ -41,5 +37,6 @@
 
   programs.zsh = {
     enable = true;
+    enableCompletion = false;
   };
 }
