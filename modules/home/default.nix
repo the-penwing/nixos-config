@@ -12,6 +12,7 @@
     ./gpg.nix
     ./helix.nix
     ./hyprland.nix
+    ./packages.nix
     ./ssh.nix
     ./starship.nix
     ./tmux.nix
