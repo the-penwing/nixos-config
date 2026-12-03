@@ -5,26 +5,32 @@
   system,
   ...
 }: {
-  home.file.".config/hypr/.luarc.json" = {
-    text = builtins.toJSON {
-      workspace = {
-        library = [
-          "${pkgs.hyprland}/share/hypr/stubs"
-        ];
-      };
-      diagnostics = {
-        globals = ["hl"];
+  home = {
+    file.".config/hypr/.luarc.json" = {
+      text = builtins.toJSON {
+        workspace = {
+          library = [
+            "${pkgs.hyprland}/share/hypr/stubs"
+          ];
+        };
+        diagnostics = {
+          globals = ["hl"];
+        };
       };
     };
-  };
 
-  home.activation.linkElephantProviders = lib.hm.dag.entryAfter ["writeBoundary"] ''
-    mkdir -p $HOME/.config/elephant/providers
-    rm -f $HOME/.config/elephant/providers/*.so
-    for f in ${inputs.elephant.packages.${system}.elephant-with-providers}/lib/elephant/providers/*.so; do
-      ln -sf "$f" $HOME/.config/elephant/providers/
-    done
-  '';
+    activation.linkElephantProviders = lib.hm.dag.entryAfter ["writeBoundary"] ''
+      mkdir -p $HOME/.config/elephant/providers
+      rm -f $HOME/.config/elephant/providers/*.so
+      for f in ${inputs.elephant.packages.${system}.elephant-with-providers}/lib/elephant/providers/*.so; do
+        ln -sf "$f" $HOME/.config/elephant/providers/
+      done
+    '';
+
+    packages = with pkgs; [
+      mprisence
+    ];
+  };
 
   dconf.settings = {
     "org/gnome/desktop/interface" = {
@@ -35,10 +41,6 @@
       font-name = "Sans 11";
     };
   };
-
-  home.packages = with pkgs; [
-    mprisence
-  ];
 
   xdg.configFile."mprisence/config.toml".source = (pkgs.formats.toml {}).generate "mprisence-config.toml" {
     player.naviterm = {

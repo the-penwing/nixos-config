@@ -4,7 +4,7 @@
 # Security notes:
 # - Keep OpenSSH disabled (Tailscale SSH is preferred)
 # - Keep firewall explicitly enabled and only open ports required for known tools
-{...}: {
+_: {
   networking = {
     hostName = "nixos-p14s";
     networkmanager.enable = false;

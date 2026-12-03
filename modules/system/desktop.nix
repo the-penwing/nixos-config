@@ -12,19 +12,21 @@
 }: let
   packageSet = import ./package-list.nix {inherit pkgs lib;};
 in {
-  services.xserver.enable = false;
-  services.xserver.xkb = {
-    layout = "au";
-    variant = "";
-  };
+  services = {
+    xserver.enable = false;
+    xserver.xkb = {
+      layout = "au";
+      variant = "";
+    };
 
-  services.displayManager.ly = {
-    enable = true;
-    settings = {
-      animation = "matrix";
-      bigclock = "en";
-      clear_password = true;
-      hide_borders = true;
+    displayManager.ly = {
+      enable = true;
+      settings = {
+        animation = "matrix";
+        bigclock = "en";
+        clear_password = true;
+        hide_borders = true;
+      };
     };
   };
 
@@ -37,13 +39,15 @@ in {
   # Privilege escalation and privileged action authentication.
   security.polkit.enable = true;
 
-  xdg.mime.defaultApplications = packageSet.mimeDefaults;
+  xdg = {
+    mime.defaultApplications = packageSet.mimeDefaults;
 
-  xdg.portal = {
-    enable = true;
-    extraPortals = with pkgs; [
-      xdg-desktop-portal-gtk
-    ];
-    config.common.default = ["hyprland" "gtk"];
+    portal = {
+      enable = true;
+      extraPortals = with pkgs; [
+        xdg-desktop-portal-gtk
+      ];
+      config.common.default = ["hyprland" "gtk"];
+    };
   };
 }

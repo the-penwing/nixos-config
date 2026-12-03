@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+_: {
   hardware.amdgpu.initrd.enable = true;
 
   hardware.acpilight.enable = true;

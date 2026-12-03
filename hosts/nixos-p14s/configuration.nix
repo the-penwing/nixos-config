@@ -13,31 +13,32 @@
     ./performance.nix
     ../../modules/system
   ];
+  nix = {
+    nixPath = ["nixpkgs=${inputs.nixpkgs}"];
 
-  nix.nixPath = ["nixpkgs=${inputs.nixpkgs}"];
+    settings = {
+      experimental-features = ["nix-command" "flakes"];
+      extra-substituters = [
+        "https://the-penwing.cachix.org"
+        "https://walker.cachix.org"
+        "https://walker-git.cachix.org"
+      ];
+      extra-trusted-public-keys = [
+        "the-penwing.cachix.org-1:b1OsSQhQU/bhmwDiMuStEovsvUIzVPYVfZt289btWAg="
+        "walker.cachix.org-1:fG8q+uAaMqhsMxWjwvk0IMb4mFPFLqHjuvfwQxE4oJM="
+        "walker-git.cachix.org-1:vmC0ocfPWh0S/vRAQGtChuiZBTAe4wiKDeyyXM0/7pM="
+      ];
+    };
 
-  nix.settings = {
-    experimental-features = ["nix-command" "flakes"];
-    extra-substituters = [
-      "https://the-penwing.cachix.org"
-      "https://walker.cachix.org"
-      "https://walker-git.cachix.org"
-    ];
-    extra-trusted-public-keys = [
-      "the-penwing.cachix.org-1:b1OsSQhQU/bhmwDiMuStEovsvUIzVPYVfZt289btWAg="
-      "walker.cachix.org-1:fG8q+uAaMqhsMxWjwvk0IMb4mFPFLqHjuvfwQxE4oJM="
-      "walker-git.cachix.org-1:vmC0ocfPWh0S/vRAQGtChuiZBTAe4wiKDeyyXM0/7pM="
-    ];
-  };
-  nix.optimise = {
-    automatic = true;
-    dates = "*-*-* 10:00:00";
-  };
-
-  nix.gc = {
-    automatic = true;
-    dates = "*-*-* 10:00:00";
-    options = "--delete-older-than 7d";
+    optimise = {
+      automatic = true;
+      dates = "*-*-* 10:00:00";
+    };
+    gc = {
+      automatic = true;
+      dates = "*-*-* 10:00:00";
+      options = "--delete-older-than 7d";
+    };
   };
 
   security.pki.certificateFiles = [./homelab.crt];
