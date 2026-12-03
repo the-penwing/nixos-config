@@ -166,10 +166,12 @@
       tio
 
       # --- Nix Infrastructure & Tooling ---
+      nix-search-tv
       alejandra
       nil
-      nix-search-tv
       nixd
+      deadnix
+      statix
 
       # Markdown Linter & Spell Checking
       rumdl
