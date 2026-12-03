@@ -21,8 +21,8 @@
       "vm.dirty_background_ratio" = 5;
     };
     tmp = {
-      tmp.useTmpfs = true;
-      tmp.tmpfsSize = "6G";
+      useTmpfs = true;
+      tmpfsSize = "6G";
     };
   };
   system.activationScripts.text = ''
