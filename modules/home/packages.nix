@@ -18,8 +18,6 @@
       export HOME=$(mktemp -d)
       mkdir -p $out/share/zsh/site-functions
       $out/bin/golang-tool-completion completion zsh > $out/share/zsh/site-functions/_go
-      substituteInPlace $out/share/zsh/site-functions/_go \
-        --replace-fail '"''${words[@]:1:$((CURRENT-1))}"' '"''${words[@]:0:$CURRENT}"'
     '';
   };
 in {
