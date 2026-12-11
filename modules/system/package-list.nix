@@ -155,7 +155,7 @@
       prettier
 
       # --- Kotlin & JVM Stack ---
-      jetbrains.idea
+      intellij-idea
       jdk21
       # Android
       android-studio
