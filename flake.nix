@@ -22,7 +22,10 @@
 
     ashell = {
       url = "github:MalpenZibo/ashell";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        rust-overlay.follows = "rust-overlay";
+      };
     };
 
     blip = {
