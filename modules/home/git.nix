@@ -28,6 +28,10 @@
         eol = "lf";
         pager = "delta";
       };
+      init = {
+        defaultBranch = "main";
+        defaultObjectFormat = "sha256";
+      };
       delta = {
         navigate = true;
         dark = true;
@@ -46,7 +50,6 @@
       };
       gpg.format = "openpgp";
       credential.helper = "!pass-git-helper $@";
-      init.defaultBranch = "main";
       merge.conflictStyle = "zdiff3";
       interactive.diffFilter = "delta --color-only";
     };
