@@ -25,7 +25,4 @@
       tmpfsSize = "6G";
     };
   };
-  system.activationScripts.text = ''
-    ln -sf ${pkgs.bash}/bin/bash /bin/bash
-  '';
 }
