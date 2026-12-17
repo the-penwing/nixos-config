@@ -27,6 +27,7 @@
       rsync
       wget
       nicotine-plus
+      stremio-linux-shell
 
       # --- Compression & Archiving ---
       p7zip
