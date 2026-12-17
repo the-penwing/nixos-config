@@ -133,6 +133,9 @@
 
       # Remove BSD fetch completions
       compdef -d fetch
+
+      # gt completions
+      command -v gt >/dev/null && source <(gt completion zsh)
     '';
   };
   home.sessionPath = [

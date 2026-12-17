@@ -52,6 +52,7 @@
       git
       github-cli
       tea
+      gitea-cli
       delta
     ];
 
