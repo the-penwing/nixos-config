@@ -13,6 +13,7 @@
     ./helix.nix
     ./hyprland.nix
     ./packages.nix
+    ./rex.nix
     ./ssh.nix
     ./starship.nix
     ./tmux.nix
