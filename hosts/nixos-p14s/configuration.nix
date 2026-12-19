@@ -22,11 +22,13 @@
         "https://the-penwing.cachix.org"
         "https://walker.cachix.org"
         "https://walker-git.cachix.org"
+        "https://rex-rune.cachix.org"
       ];
       extra-trusted-public-keys = [
         "the-penwing.cachix.org-1:b1OsSQhQU/bhmwDiMuStEovsvUIzVPYVfZt289btWAg="
         "walker.cachix.org-1:fG8q+uAaMqhsMxWjwvk0IMb4mFPFLqHjuvfwQxE4oJM="
         "walker-git.cachix.org-1:vmC0ocfPWh0S/vRAQGtChuiZBTAe4wiKDeyyXM0/7pM="
+        "rex-rune.cachix.org-1:a4YAUumUdnqntmKL5x1x7tg5v6JQ7Th2S8oBIZlO71E="
       ];
     };
 

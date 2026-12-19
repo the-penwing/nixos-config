@@ -25,6 +25,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    rex-rune = {
+      url = "github:shuv1337/rex-rune";
+    };
+
     ashell = {
       url = "github:MalpenZibo/ashell";
       inputs = {
