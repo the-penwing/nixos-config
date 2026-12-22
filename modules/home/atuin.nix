@@ -6,7 +6,7 @@ _: {
       "--disable-up-arrow"
     ];
     settings = {
-      sync_address = "https://thepenwing.asuscomm.com/atuin";
+      sync_address = "https://atuin.thepenwing.dev";
       sync_frequency = "10m";
 
       inline_height = 15;
