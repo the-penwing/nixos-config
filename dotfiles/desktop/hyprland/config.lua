@@ -124,7 +124,7 @@ hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 5, bezier = "s
 
 -- Apps
 hl.bind(mod .. " + Return", hl.dsp.exec_cmd("ghostty"))
-hl.bind(mod .. " + M", hl.dsp.exec_cmd("ghostty"))
+hl.bind(mod .. " + SHIFT + Return", hl.dsp.exec_cmd("rex-rune"))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd("firefox"))
 hl.bind(mod .. " + E", hl.dsp.exec_cmd("thunar"))
 hl.bind(mod .. " + D", hl.dsp.exec_cmd("zeal"))
