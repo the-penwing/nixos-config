@@ -8,7 +8,8 @@
   programs.git = {
     enable = true;
     signing = {
-      key = "3949612C4B58A93F3DCD7488A11420689178B907";
+      format = "ssh";
+      key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIEdjloh80CEKrdFZt1DSpOAo7mR+lvFyagt5C83w126 benvanleeuwen01@gmail.com";
       signByDefault = true;
     };
     settings = {
@@ -48,7 +49,7 @@
         clean = "git-lfs clean -- %f";
         smudge = "git-lfs smudge -- %f";
       };
-      gpg.format = "openpgp";
+      gpg.ssh.allowedSignersFile = "/home/benvl/.config/git/allowed_signers";
       credential.helper = "!pass-git-helper $@";
       merge.conflictStyle = "zdiff3";
       interactive.diffFilter = "delta --color-only";
