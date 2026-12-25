@@ -134,6 +134,10 @@
       delve
       golangci-lint
 
+      # --- Zig Stack ---
+      zig
+      zig-shell-completions
+
       # --- Python Stack ---
       black
       pyenv
