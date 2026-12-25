@@ -47,6 +47,7 @@
       # --- Documentation & Manuals ---
       man-pages
       man-pages-posix
+      zeal
       tlrc
 
       # --- Version Control Systems ---
