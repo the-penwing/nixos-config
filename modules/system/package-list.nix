@@ -137,6 +137,7 @@
       # --- Zig Stack ---
       zig
       zig-shell-completions
+      zls
 
       # --- Python Stack ---
       black
