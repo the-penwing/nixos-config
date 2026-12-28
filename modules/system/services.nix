@@ -13,6 +13,7 @@
     };
     info.enable = true;
     doc.enable = true;
+    dev.enable = true;
   };
 
   services = {

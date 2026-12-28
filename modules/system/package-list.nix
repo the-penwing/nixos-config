@@ -103,6 +103,18 @@
       nasmfmt
       xxd
 
+      # --- Debugging & Tracing ---
+      gdb
+      valgrind
+      strace
+      ltrace
+      lsof
+
+      # --- Offline Project Tools ---
+      sqlite
+      netcat-openbsd
+      mdbook
+
       # --- C & C++ Stack ---
       clang-tools
       gcc
