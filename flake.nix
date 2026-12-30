@@ -12,7 +12,6 @@
 
     the-penwing = {
       url = "github:the-penwing/nix-repo";
-      inputs = {nixpkgs.follows = "nixpkgs";};
     };
 
     ghostty = {

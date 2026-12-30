@@ -260,7 +260,7 @@
       iamb
 
       # --- Media, Art & CAD ---
-      aseprite
+      # aseprite # currently broken, will uncomment when patched upstream
       feh
       vlc
       xournalpp
