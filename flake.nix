@@ -14,7 +14,7 @@
     };
 
     the-penwing = {
-      url = "github:the-penwing/nix-repo";
+      url = "git+https://tangled.org/thepenwing.tngl.sh/nix-repo";
     };
 
     ghostty = {
