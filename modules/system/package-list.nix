@@ -26,6 +26,7 @@
       curl
       rsync
       wget
+      cloudflared
       nicotine-plus
       stremio-linux-shell
 

@@ -18,6 +18,10 @@ _: {
         HostName gitea.taile9a1d6.ts.net
         User git
 
+      Host knot.thepenwing.dev
+        User git
+        ProxyCommand cloudflared access ssh --hostname knot-ssh.thepenwing.dev
+
       Host alpine
         Hostname 192.168.50.222
         Port 22
