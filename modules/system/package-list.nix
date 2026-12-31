@@ -145,6 +145,9 @@
       # --- Go Stack ---
       go
       delve
+      gopls
+      gofumpt
+      gotools
       golangci-lint
 
       # --- Zig Stack ---
